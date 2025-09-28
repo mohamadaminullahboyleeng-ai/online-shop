@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h3>👑 Panel Admin</h3>
+
+  <h4>Daftar User</h4>
+  <table id="user-table">
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Nama</th>
+        <th>Email</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <h4>Tambah Produk</h4>
+  <input type="text" id="prod-name" placeholder="Nama Produk">
+  <input type="text" id="prod-price" placeholder="Harga Produk">
+  <input type="text" id="prod-img" placeholder="URL Gambar">
+  <button onclick="addProduct()">Tambah Produk</button>
+
+  <br><br>
+  <button onclick="logout()">Logout</button>
+</div>
+<script src="script.js"></script>
+<script>
+  loadUsers();
+</script>
+</body>
+</html>

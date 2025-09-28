@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Login & Registrasi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <div id="register-form">
+    <h2>Registrasi</h2>
+    <input type="text" id="reg-name" placeholder="Nama Lengkap">
+    <input type="email" id="reg-email" placeholder="Email">
+    <input type="password" id="reg-pass" placeholder="Password">
+    <input type="password" id="reg-pass2" placeholder="Konfirmasi Password">
+    <button onclick="register()">Daftar</button>
+    <span class="toggle-link" onclick="toggleForm()">Sudah punya akun? Login</span>
+  </div>
+
+  <div id="login-form" style="display:none;">
+    <h2>Login</h2>
+    <input type="email" id="login-email" placeholder="Email">
+    <input type="password" id="login-pass" placeholder="Password">
+    <button onclick="login()">Masuk</button>
+    <span class="toggle-link" onclick="toggleForm()">Belum punya akun? Registrasi</span>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
